@@ -3,5 +3,6 @@
 # "Update Security IP Lists" workflow (or wait for the hourly run).
 #
 # Example:
-# fi
-# ru
+# us
+# de
+# cn
