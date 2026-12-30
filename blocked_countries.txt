@@ -1,0 +1,7 @@
+# Countries to block, one ISO 3166-1 alpha-2 code per line (case-insensitive).
+# Lines starting with # are ignored. Edit this file and run the
+# "Update Security IP Lists" workflow (or wait for the hourly run).
+#
+# Example:
+# fi
+# ru
